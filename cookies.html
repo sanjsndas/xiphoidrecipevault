@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Cookies Policy | Xiphoid Recipes Vault</title>
+    <meta name="description" content="Learn how Xiphoid Recipes Vault uses cookies, trackers, and similar technologies. Manage your preferences and understand our commitment to your privacy.">
+    <meta name="keywords" content="cookies policy, cookie consent, tracking technologies, recipe website cookies, Xiphoid cookies, GDPR cookies">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+            color: #2d1818;
+            line-height: 1.6;
+        }
+
+        /* Red Theme Variables (consistent with privacy policy and main site) */
+        :root {
+            --primary-red: #c0392b;
+            --dark-red: #922b21;
+            --light-red: #e74c3c;
+            --crimson: #dc143c;
+            --rose: #ff6b6b;
+            --wine: #722f37;
+            --cream: #fff8f0;
+            --shadow-sm: 0 5px 15px rgba(0,0,0,0.08);
+            --shadow-md: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        /* Header & Navigation (identical to privacy page) */
+        header {
+            background: linear-gradient(135deg, var(--dark-red), var(--primary-red));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            border-bottom: 5px solid var(--crimson);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #ffd700;
+        }
+
+        nav {
+            background: var(--wine);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            transition: all 0.3s;
+            border-radius: 25px;
+        }
+
+        nav ul li a:hover {
+            background: var(--light-red);
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Hero section for cookies page */
+        .cookies-hero {
+            background: linear-gradient(rgba(114, 47, 55, 0.92), rgba(146, 43, 33, 0.92)), url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=1600');
+            background-size: cover;
+            background-position: center 35%;
+            border-radius: 28px;
+            padding: 3rem 2rem;
+            margin-bottom: 2.5rem;
+            text-align: center;
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+
+        .cookies-hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .cookies-hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        /* main content card (same style) */
+        .cookies-card {
+            background: white;
+            border-radius: 32px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 2rem;
+            border-top: 6px solid var(--primary-red);
+        }
+
+        .cookies-card h2 {
+            color: var(--primary-red);
+            font-size: 1.9rem;
+            margin-top: 1.8rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid var(--light-red);
+            padding-left: 1rem;
+        }
+
+        .cookies-card h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .cookies-card h3 {
+            color: var(--wine);
+            font-size: 1.4rem;
+            margin: 1.5rem 0 0.8rem 0;
+        }
+
+        .cookies-card p, .cookies-card li {
+            color: #2d2a2a;
+            margin-bottom: 1rem;
+        }
+
+        .cookies-card ul, .cookies-card ol {
+            margin-left: 2rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .cookies-card li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-box {
+            background: #fff2ef;
+            border-left: 4px solid var(--crimson);
+            padding: 1.2rem 1.8rem;
+            border-radius: 20px;
+            margin: 1.5rem 0;
+            font-style: normal;
+        }
+
+        .last-updated {
+            background: #fae9e7;
+            display: inline-block;
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--dark-red);
+            font-weight: bold;
+            margin-bottom: 1.2rem;
+        }
+
+        .table-of-contents {
+            background: #fdf6f3;
+            padding: 1.2rem 1.8rem;
+            border-radius: 24px;
+            margin-bottom: 2rem;
+        }
+
+        .table-of-contents h3 {
+            margin-top: 0;
+            color: var(--dark-red);
+        }
+
+        .table-of-contents ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.8rem;
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .table-of-contents li a {
+            color: var(--primary-red);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dotted transparent;
+            transition: 0.2s;
+        }
+
+        .table-of-contents li a:hover {
+            border-bottom-color: var(--primary-red);
+        }
+
+        /* Cookie preference button / demo interactive section */
+        .preference-panel {
+            background: #fff9f7;
+            border-radius: 28px;
+            padding: 1.8rem;
+            margin-top: 2rem;
+            border: 1px solid #ffcdc2;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.03);
+        }
+
+        .cookie-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1rem 0 0.5rem;
+        }
+
+        .btn-cookie {
+            background: var(--primary-red);
+            border: none;
+            color: white;
+            padding: 0.7rem 1.6rem;
+            border-radius: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 0.9rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .btn-cookie:hover {
+            background: var(--dark-red);
+            transform: scale(0.98);
+        }
+
+        .btn-outline-cookie {
+            background: transparent;
+            border: 2px solid var(--primary-red);
+            color: var(--primary-red);
+        }
+
+        .btn-outline-cookie:hover {
+            background: var(--primary-red);
+            color: white;
+        }
+
+        .cookie-status {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            background: #f0ece9;
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+        }
+
+        footer {
+            background: #2d1818;
+            color: #ffcccc;
+            padding: 3rem 2rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--light-red);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section a {
+            color: #ffcccc;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            color: var(--rose);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #ffcccc33;
+        }
+
+        @media (max-width: 850px) {
+            .cookies-hero h1 {
+                font-size: 2rem;
+            }
+            nav ul {
+                gap: 0.8rem;
+            }
+            .cookies-card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Xiphoid <span>Recipes Vault</span></div>
+    <p>Where Every Recipe Tells a Story — 500+ Authentic Dishes</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Terms Of Service</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html" style="background: var(--light-red);">Cookies Policy</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <!-- Hero Section -->
+    <div class="cookies-hero">
+        <h1>🍪 Cookies With Care</h1>
+        <p>Like a perfectly baked cookie, we use just the right ingredients (trackers) to improve your experience. Transparency is our secret spice.</p>
+    </div>
+
+    <!-- Main Cookies Content Card -->
+    <div class="cookies-card">
+        <div class="last-updated">📅 Last updated: April 23, 2026</div>
+        
+        <!-- Table of Contents -->
+        <div class="table-of-contents">
+            <h3>📖 Cookie guide</h3>
+            <ul>
+                <li><a href="#what-are-cookies">What are cookies?</a></li>
+                <li><a href="#cookies-we-use">Types of cookies we use</a></li>
+                <li><a href="#manage-cookies">Managing your preferences</a></li>
+                <li><a href="#third-party-cookies">Third-party cookies</a></li>
+                <li><a href="#cookie-consent">Your consent & rights</a></li>
+                <li><a href="#updates-cookies">Policy updates</a></li>
+                <li><a href="#contact-cookies">Contact us</a></li>
+            </ul>
+        </div>
+        
+        <h2 id="what-are-cookies">🍪 1. What Are Cookies & Similar Technologies?</h2>
+        <p>Cookies are small text files that websites place on your device (computer, smartphone, or tablet) when you visit. They help the website remember your actions and preferences (like language, login details, and display settings) over a period of time, so you don’t have to re-enter them whenever you return to the site. At <strong>Xiphoid Recipes Vault</strong>, we also use localStorage, pixels, and other tracking technologies to analyze trends and enhance your cooking exploration.</p>
+        
+        <div class="highlight-box">
+            🍰 <strong>Think of cookies as helpful kitchen assistants:</strong> They remember your favorite recipe categories, avoid showing you the same pop-ups, and help us serve the most relevant content. No personal secrets stored — just functional magic.
+        </div>
+        
+        <h2 id="cookies-we-use">📊 2. Types of Cookies We Use</h2>
+        <p>Our recipe vault uses a balanced mix of cookies, each serving a unique purpose. Below is the full breakdown:</p>
+        <ul>
+            <li><strong>Strictly Necessary Cookies:</strong> Essential for navigating the site and using core features such as accessing secure areas, basic page rendering, and maintaining session stability. Without these, the site cannot function properly. (e.g., session cookies, CSRF tokens).</li>
+            <li><strong>Performance & Analytics Cookies:</strong> These collect anonymous information about how visitors interact with Xiphoid Recipes Vault — which recipes are most loved, page load speed, and potential errors. We use Google Analytics (anonymized IP) and internal metrics to improve user experience.</li>
+            <li><strong>Functional Cookies:</strong> Remember your preferences, like whether you’ve expanded recipe categories, your preferred measurement unit (cups vs grams), or if you've closed a promotional banner. These make your journey smoother.</li>
+            <li><strong>Targeting/Advertising Cookies (Limited):</strong> We do NOT run intrusive ads. However, if in future we partner with affiliate programs (cookware, ingredients), these cookies may help serve relevant offers. You can opt-out anytime.</li>
+        </ul>
+        
+        <h3>📌 Specific cookies we may set:</h3>
+        <ul>
+            <li><code>cookie_consent_pref</code> — stores your cookie preferences (essential, analytics, etc.).</li>
+            <li><code>session_id</code> — temporary ID for site navigation.</li>
+            <li><code>saved_recipes</code> — local preference to remember bookmarked recipes (optional).</li>
+            <li><code>_ga, _gid</code> — Google Analytics identifiers to track traffic patterns.</li>
+        </ul>
+        
+        <h2 id="manage-cookies">⚙️ 3. Managing Your Cookie Preferences</h2>
+        <p>You have full control! You can manage, disable, or delete cookies through your browser settings at any time. Most browsers accept cookies automatically, but you can modify your settings to decline cookies or alert you before one is placed. Keep in mind that disabling strictly necessary cookies may impact site functionality and your ability to use certain features.</p>
+        <p><strong>How to manage cookies on popular browsers:</strong> Chrome, Firefox, Safari, Edge — visit their respective help sections. Additionally, you can opt-out of Google Analytics by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" style="color: var(--primary-red);">Google Analytics Opt-out Browser Add-on</a>.</p>
+        
+        <!-- Interactive preference panel (demo / educational) -->
+        <div class="preference-panel">
+            <h3 style="margin-top:0; color: var(--dark-red);">🧑‍🍳 Try our cookie preference demo</h3>
+            <p>Adjust your virtual cookie settings for this site. Your choice will be stored locally (simulated consent).</p>
+            <div class="cookie-buttons">
+                <button id="acceptAllBtn" class="btn-cookie">✅ Accept all cookies</button>
+                <button id="rejectNonEssentialBtn" class="btn-cookie btn-outline-cookie">❌ Reject non-essential</button>
+                <button id="essentialOnlyBtn" class="btn-cookie btn-outline-cookie">⚙️ Essential only</button>
+            </div>
+            <div id="cookieStatusMsg" class="cookie-status">
+                🍪 No preference set yet. Click an option above.
+            </div>
+            <p style="font-size:0.8rem; margin-top:0.8rem;">* This interactive panel demonstrates how consent works. Actual cookie settings can be managed via browser tools.</p>
+        </div>
+        
+        <h2 id="third-party-cookies">🔗 4. Third-Party Cookies & Services</h2>
+        <p>We occasionally embed content from trusted partners to enrich your experience (e.g., recipe video previews from YouTube, social sharing buttons). These third-party services may place cookies on your device when you interact with them. We do not control those cookies, and we encourage you to review the privacy policies of those third parties. Currently, our main third-party tools include:</p>
+        <ul>
+            <li><strong>Google Analytics:</strong> Provides aggregated usage insights. Google’s privacy policy applies.</li>
+            <li><strong>YouTube (embedded recipe clips):</strong> May set cookies if you play videos.</li>
+            <li><strong>Fontawesome / CDNs:</strong> May use performance cookies.</li>
+        </ul>
+        
+        <h2 id="cookie-consent">📜 5. Your Consent & Legal Basis</h2>
+        <p>When you first visit Xiphoid Recipes Vault, you see a cookie banner (implied consent through continued use). By continuing to browse, you agree to our use of essential and analytics cookies as described. For non-essential cookies, we request your active consent. You can withdraw consent at any time by clearing cookies or adjusting your browser settings. Our cookie management aligns with GDPR, ePrivacy Directive, CCPA, and global regulations.</p>
+        
+        <div class="highlight-box">
+            🧾 <strong>Transparency first:</strong> We never use cookies to collect sensitive personal information like financial data or health details. Your recipe searches remain your own.
+        </div>
+        
+        <h2 id="updates-cookies">🔄 6. Updates to This Cookies Policy</h2>
+        <p>As we add new features or legal requirements evolve, we may revise this Cookies Policy. Any changes will be posted on this page with an updated "Last updated" date. We encourage you to review this policy periodically. In case of significant modifications, we will notify you via a website notice or email (if applicable).</p>
+        
+        <h2 id="contact-cookies">📬 7. Questions About Cookies? Contact Our Digital Kitchen</h2>
+        <p>If you have any doubts, want to request detailed cookie data, or need assistance in managing your preferences, please reach out to our Privacy & Compliance Team:</p>
+        <ul>
+            <li>Email: <a href="mailto:cookies@xiphoidrecipes.com" style="color: var(--primary-red);">cookies@xiphoidrecipes.com</a></li>
+            <li>Contact form: <a href="contact.html" style="color: var(--primary-red);">Click here to contact us</a></li>
+            <li>Postal: Xiphoid Recipes Vault — Data Protection, 123 Culinary Street, Foodie District, New York, NY 10001, USA</li>
+        </ul>
+        
+        <p>For general privacy inquiries, refer to our <a href="privacy.html" style="color: var(--primary-red); font-weight: bold;">Privacy Policy</a> which complements this Cookies Policy.</p>
+        
+        <div class="highlight-box" style="margin-top: 1.5rem;">
+            🍪 <strong>Bake with confidence:</strong> At Xiphoid Recipes Vault, we believe that just like a good recipe, your data deserves respect, clarity, and a touch of warmth. Thank you for cooking with us.
+        </div>
+    </div>
+    
+    <!-- Additional compliance note -->
+    <div style="background: rgba(192,57,43,0.06); border-radius: 24px; padding: 1.3rem; text-align: center; border: 1px solid #ffc7c7;">
+        <p style="font-size: 0.95rem;">🔐 We respect your digital privacy. This Cookie Policy works hand-in-hand with GDPR & CCPA regulations. You can change your cookie settings anytime via your browser or using the demo panel above.</p>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Xiphoid Recipes Vault</h3>
+            <p>Preserving authentic recipes since 2024. Your daily cooking companion.</p>
+        </div>
+        <div class="footer-section">
+            <h3>Contact & Location</h3>
+            <p>📍 123 Culinary Street, Foodie District, New York, NY 10001, USA</p>
+            <p>📞 +1 (555) 789-0123</p>
+            <p>✉️ hello@xiphoidrecipes.com</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <p><a href="#">About Us</a></p>
+            <p><a href="privacy.html">Privacy Policy</a></p>
+            <p><a href="cookies.html">Cookies Policy</a></p>
+            <p><a href="contact.html">Contact Us</a></p>
+        </div>
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <p>Instagram | Facebook | Pinterest | YouTube</p>
+            <p>© 2025 Xiphoid Recipes Vault</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Xiphoid Recipes Vault — Trusted recipes, transparent cookie practices. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    (function() {
+        // interactive cookie preference demo (simulated client-side preferences)
+        const statusDiv = document.getElementById('cookieStatusMsg');
+        
+        function setPreferenceMessage(type) {
+            if (type === 'all') {
+                statusDiv.innerHTML = '✅ Cookie preference saved: All cookies (essential, analytics, functional, targeting) accepted. You can change browser settings anytime.';
+                localStorage.setItem('demo_cookie_pref', 'all');
+            } else if (type === 'essential') {
+                statusDiv.innerHTML = '⚙️ Cookie preference saved: Only strictly necessary cookies enabled. Analytics and optional features may be limited.';
+                localStorage.setItem('demo_cookie_pref', 'essential');
+            } else if (type === 'nonessential-off') {
+                statusDiv.innerHTML = '❌ Cookie preference saved: Non-essential cookies rejected. Only essential cookies will operate. Performance may be unaffected.';
+                localStorage.setItem('demo_cookie_pref', 'reject-nonessential');
+            }
+            // Also simulate a little console log
+            console.log(`[Xiphoid Cookies] User set preference: ${type}`);
+        }
+        
+        // Load previous preference if exists
+        const savedPref = localStorage.getItem('demo_cookie_pref');
+        if (savedPref) {
+            if (savedPref === 'all') statusDiv.innerHTML = '🍪 Current demo preference: All cookies accepted. (stored locally)';
+            else if (savedPref === 'essential') statusDiv.innerHTML = '🍪 Current demo preference: Essential cookies only.';
+            else if (savedPref === 'reject-nonessential') statusDiv.innerHTML = '🍪 Current demo preference: Non-essential rejected.';
+        }
+        
+        const acceptAll = document.getElementById('acceptAllBtn');
+        const rejectNonEssential = document.getElementById('rejectNonEssentialBtn');
+        const essentialOnly = document.getElementById('essentialOnlyBtn');
+        
+        if (acceptAll) {
+            acceptAll.addEventListener('click', () => setPreferenceMessage('all'));
+        }
+        if (rejectNonEssential) {
+            rejectNonEssential.addEventListener('click', () => setPreferenceMessage('nonessential-off'));
+        }
+        if (essentialOnly) {
+            essentialOnly.addEventListener('click', () => setPreferenceMessage('essential'));
+        }
+        
+        // Additional small effect: make external links open safely and show year update
+        const yearSpan = document.querySelector('.footer-section p:last-child');
+        if (yearSpan && yearSpan.innerText.includes('© 2025')) {
+            // optionally dynamic year, but not necessary, we keep brand consistency.
+        }
+    })();
+</script>
+</body>
+</html>

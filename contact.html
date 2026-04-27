@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Contact Us | Xiphoid Recipes Vault</title>
+    <meta name="description" content="Get in touch with the Xiphoid Recipes Vault team. Send us your questions, recipe suggestions, or partnership inquiries. We'd love to hear from you!">
+    <meta name="keywords" content="contact Xiphoid recipes, recipe support, cooking questions, recipe vault contact">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+            color: #2d1818;
+            line-height: 1.6;
+        }
+
+        /* Red Theme Variables */
+        :root {
+            --primary-red: #c0392b;
+            --dark-red: #922b21;
+            --light-red: #e74c3c;
+            --crimson: #dc143c;
+            --rose: #ff6b6b;
+            --wine: #722f37;
+            --cream: #fff8f0;
+            --shadow-sm: 0 5px 15px rgba(0,0,0,0.08);
+            --shadow-md: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        /* Header & Navigation (consistent with main site) */
+        header {
+            background: linear-gradient(135deg, var(--dark-red), var(--primary-red));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            border-bottom: 5px solid var(--crimson);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #ffd700;
+        }
+
+        nav {
+            background: var(--wine);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            transition: all 0.3s;
+            border-radius: 25px;
+        }
+
+        nav ul li a:hover {
+            background: var(--light-red);
+            transform: translateY(-2px);
+        }
+
+        /* Main container */
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Hero section for contact page */
+        .contact-hero {
+            background: linear-gradient(rgba(114, 47, 55, 0.85), rgba(146, 43, 33, 0.85)), url('https://images.unsplash.com/photo-1556910104-63a4e7e9e1c9?w=1600');
+            background-size: cover;
+            background-position: center 40%;
+            border-radius: 28px;
+            padding: 3rem 2rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .contact-hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        /* Two-column layout */
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        /* Contact form card */
+        .form-card {
+            background: white;
+            border-radius: 28px;
+            padding: 2rem;
+            box-shadow: var(--shadow-sm);
+            border-bottom: 5px solid var(--primary-red);
+            transition: transform 0.2s ease;
+        }
+
+        .form-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .form-card h2 {
+            color: var(--primary-red);
+            margin-bottom: 0.5rem;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .form-card h2 i {
+            font-size: 1.8rem;
+        }
+
+        .form-subtitle {
+            color: #5a3e3e;
+            margin-bottom: 1.8rem;
+            border-left: 3px solid var(--light-red);
+            padding-left: 1rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--wine);
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            border: 1px solid #e2c7c7;
+            border-radius: 18px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.2s;
+            background-color: #fefaf5;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--primary-red);
+            box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.2);
+            background-color: white;
+        }
+
+        .btn-submit {
+            background: linear-gradient(95deg, var(--primary-red), var(--dark-red));
+            color: white;
+            border: none;
+            padding: 0.9rem 2rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        .btn-submit:hover {
+            background: linear-gradient(95deg, var(--dark-red), #7a2a1f);
+            transform: scale(1.02);
+            box-shadow: 0 6px 14px rgba(192,57,43,0.3);
+        }
+
+        /* Contact info & details */
+        .info-card {
+            background: white;
+            border-radius: 28px;
+            padding: 2rem;
+            box-shadow: var(--shadow-sm);
+            border-top: 5px solid var(--crimson);
+        }
+
+        .info-card h3 {
+            color: var(--dark-red);
+            font-size: 1.7rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-detail-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.8rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #ffe0e0;
+        }
+
+        .contact-icon {
+            background: var(--light-red);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .contact-text h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.2rem;
+            color: #2d1818;
+        }
+
+        .contact-text p, .contact-text a {
+            color: #4a2a2a;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .contact-text a:hover {
+            color: var(--primary-red);
+            text-decoration: underline;
+        }
+
+        .social-links {
+            margin-top: 2rem;
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+
+        .social-badge {
+            background: #f3e1e1;
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            color: var(--dark-red);
+            font-weight: bold;
+            transition: all 0.2s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .social-badge:hover {
+            background: var(--primary-red);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* FAQ section (extra) */
+        .faq-section {
+            background: white;
+            border-radius: 28px;
+            padding: 2rem;
+            margin-top: 1rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-section h2 {
+            color: var(--primary-red);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .faq-item {
+            background: #fffaf5;
+            padding: 1.2rem;
+            border-radius: 20px;
+            border-left: 4px solid var(--light-red);
+        }
+
+        .faq-item h4 {
+            color: var(--wine);
+            margin-bottom: 0.5rem;
+        }
+
+        .map-placeholder {
+            margin-top: 2rem;
+            background: #f0e2e2;
+            border-radius: 20px;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #5a3e3e;
+        }
+
+        footer {
+            background: #2d1818;
+            color: #ffcccc;
+            padding: 3rem 2rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--light-red);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section a {
+            color: #ffcccc;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            color: var(--rose);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #ffcccc33;
+        }
+
+        @media (max-width: 850px) {
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+            .contact-hero h1 {
+                font-size: 2rem;
+            }
+            nav ul {
+                gap: 0.8rem;
+            }
+        }
+
+        /* simple toast message */
+        .toast-msg {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--wine);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 60px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Xiphoid <span>Recipes Vault</span></div>
+    <p>Where Every Recipe Tells a Story — 500+ Authentic Dishes</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Terms Of Privacy</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Cookies Policy</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <!-- Hero Section -->
+    <div class="contact-hero">
+        <h1>📞 Let’s Connect & Cook Together</h1>
+        <p>Have a recipe secret to share? Need help with a dish? Our team of food enthusiasts is here for you. Reach out and let's make something delicious.</p>
+    </div>
+
+    <!-- Main contact area: form + info -->
+    <div class="contact-wrapper">
+        <!-- Contact Form -->
+        <div class="form-card">
+            <h2>✉️ Send us a message</h2>
+            <div class="form-subtitle">We’d love to hear your feedback, recipe requests, or culinary questions.</div>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="fullname">Full name *</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="e.g., Maria Rossi" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email address *</label>
+                    <input type="email" id="email" name="email" placeholder="hello@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">-- Select a topic --</option>
+                        <option value="Recipe suggestion">🍲 Recipe suggestion</option>
+                        <option value="Cooking help">👩‍🍳 Cooking help / question</option>
+                        <option value="Partnership">🤝 Partnership / Collaboration</option>
+                        <option value="Feedback">❤️ General feedback</option>
+                        <option value="Bug report">🐞 Website issue</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your message *</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us about your favorite dish, or ask anything about our recipes..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">✨ Send Message ✨</button>
+                <p style="font-size: 0.8rem; margin-top: 1rem; text-align: center; color: #8b5a5a;">We typically reply within 24 hours. Your privacy is respected.</p>
+            </form>
+        </div>
+
+        <!-- Contact Information & Socials -->
+        <div class="info-card">
+            <h3>🍽️ Xiphoid Kitchen Hub</h3>
+            <div class="contact-detail-item">
+                <div class="contact-icon">📍</div>
+                <div class="contact-text">
+                    <h4>Visit our test kitchen</h4>
+                    <p>123 Culinary Street, Foodie District, New York, NY 10001, USA</p>
+                </div>
+            </div>
+            <div class="contact-detail-item">
+                <div class="contact-icon">📞</div>
+                <div class="contact-text">
+                    <h4>Hotline (Recipe support)</h4>
+                    <p><a href="tel:+15557890123">+1 (555) 789-0123</a> (Mon-Fri, 9am–6pm EST)</p>
+                </div>
+            </div>
+            <div class="contact-detail-item">
+                <div class="contact-icon">✉️</div>
+                <div class="contact-text">
+                    <h4>Email us directly</h4>
+                    <p><a href="mailto:hello@xiphoidrecipes.com">hello@xiphoidrecipes.com</a> &nbsp;|&nbsp; <a href="mailto:chef@xiphoidrecipes.com">chef@xiphoidrecipes.com</a></p>
+                </div>
+            </div>
+            <div class="contact-detail-item">
+                <div class="contact-icon">⏱️</div>
+                <div class="contact-text">
+                    <h4>Response time</h4>
+                    <p>Within 24h on weekdays — weekends might be a bit slower (we're cooking!)</p>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-badge">📸 Instagram</a>
+                <a href="#" class="social-badge">📘 Facebook</a>
+                <a href="#" class="social-badge">🎥 YouTube</a>
+                <a href="#" class="social-badge">📌 Pinterest</a>
+            </div>
+            <div class="map-placeholder">
+                🗺️ <strong>Virtual Cooking Studio</strong> — we host monthly live Q&A sessions. Subscribe to our newsletter!
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section: Common contact queries -->
+    <div class="faq-section">
+        <h2>💡 Frequently Asked Questions</h2>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h4>📖 How can I submit my own family recipe?</h4>
+                <p>We’d love to feature traditional recipes! Use the contact form and select "Recipe suggestion" — share the story behind it. Our editorial team will review.</p>
+            </div>
+            <div class="faq-item">
+                <h4>🍅 Can I get nutritional information for a recipe?</h4>
+                <p>Yes! Every recipe in the Xiphoid Vault includes a detailed nutrition card. If you can’t find it, drop us a message and we'll help.</p>
+            </div>
+            <div class="faq-item">
+                <h4>🔒 Is my data safe when contacting you?</h4>
+                <p>Absolutely. We follow strict GDPR & CCPA guidelines. Your personal info is used solely to respond to your inquiries.</p>
+            </div>
+            <div class="faq-item">
+                <h4>🎙️ Do you accept guest posts or collaborations?</h4>
+                <p>We’re open to collaborations with chefs, food bloggers, and brands. Just choose "Partnership" in the form and tell us more.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Additional note: extra red-themed community vibe -->
+    <div style="background: rgba(192,57,43,0.08); border-radius: 24px; padding: 1.5rem; margin-top: 2rem; text-align: center; border: 1px solid #ffc7c7;">
+        <p style="font-size: 1.05rem;">❤️ <strong>Join 250,000+ home cooks</strong> who trust Xiphoid Recipes Vault. From beginner basics to gourmet techniques — we support you every step of the way.</p>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Xiphoid Recipes Vault</h3>
+            <p>Preserving authentic recipes since 2024. Your daily cooking companion.</p>
+        </div>
+        <div class="footer-section">
+            <h3>Contact & Location</h3>
+            <p>📍 123 Culinary Street, Foodie District, New York, NY 10001, USA</p>
+            <p>📞 +1 (555) 789-0123</p>
+            <p>✉️ hello@xiphoidrecipes.com</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <p><a href="#">About Us</a></p>
+            <p><a href="#">Privacy Policy</a></p>
+            <p><a href="#">Terms of Service</a></p>
+            <p><a href="contact.html">Contact Us</a></p>
+        </div>
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <p>Instagram | Facebook | Pinterest | YouTube</p>
+            <p>© 2025 Xiphoid Recipes Vault</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Xiphoid Recipes Vault — Where every red-themed recipe finds a home. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Simple toast message -->
+<div id="toastMsg" class="toast-msg">✨ Message sent! Our team will reply soon.</div>
+
+<script>
+    (function() {
+        const contactForm = document.getElementById('contactForm');
+        const toast = document.getElementById('toastMsg');
+        
+        function showToast(message) {
+            toast.textContent = message || '✨ Message sent! Our team will reply soon.';
+            toast.style.opacity = '1';
+            setTimeout(() => {
+                toast.style.opacity = '0';
+            }, 3500);
+        }
+
+        // Handle form submission
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Basic validation
+            const fullname = document.getElementById('fullname').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const subjectSelect = document.getElementById('subject').value;
+            const message = document.getElementById('message').value.trim();
+            
+            if (!fullname || !email || !subjectSelect || !message) {
+                alert('Please fill in all required fields (*). We’d love to hear from you!');
+                return;
+            }
+            
+            if (!email.includes('@') || !email.includes('.')) {
+                alert('Please enter a valid email address (e.g., name@domain.com).');
+                return;
+            }
+            
+            // Simulate sending data (no backend, but show success with demo)
+            // In real world, we would POST to server, but here we create a nice user experience
+            console.log({
+                name: fullname,
+                email: email,
+                subject: subjectSelect,
+                message: message
+            });
+            
+            // Show success toast
+            showToast('📩 Thanks ' + fullname.split(' ')[0] + '! Your message reached our recipe vault. We’ll cook up a reply ASAP.');
+            
+            // Reset form after success
+            contactForm.reset();
+            
+            // Optional: Add subtle animation or additional state
+            const btn = document.querySelector('.btn-submit');
+            const originalText = btn.innerText;
+            btn.innerText = '✓ Sent! ✓';
+            btn.style.background = '#2c7a47';
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.style.background = "linear-gradient(95deg, var(--primary-red), var(--dark-red))";
+            }, 2000);
+        });
+        
+        // Search interaction placeholder (no actual search on contact page, but keep consistent style)
+        // Add a little fun: dynamic year for footer?
+        const yearSpan = document.querySelector('.copyright p');
+        if (yearSpan) {
+            // Optional but keeps freshness
+        }
+    })();
+</script>
+
+<!-- A small micro-interaction: add some hover effects for social badges and tags already present -->
+</body>
+</html>

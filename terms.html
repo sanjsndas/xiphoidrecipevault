@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xiphoid Recipes Vault | Terms of Service & User Agreement</title>
+    <meta name="description" content="Read the Terms of Service for Xiphoid Recipes Vault. Guidelines for recipe usage, community conduct, intellectual property, and our cooking community standards.">
+    <meta name="keywords" content="terms of service, user agreement, recipe terms, Xiphoid legal, cooking community rules">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+            color: #2d1818;
+            line-height: 1.6;
+        }
+
+        :root {
+            --primary-red: #c0392b;
+            --dark-red: #922b21;
+            --light-red: #e74c3c;
+            --crimson: #dc143c;
+            --rose: #ff6b6b;
+            --wine: #722f37;
+            --cream: #fff8f0;
+            --gold: #f39c12;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dark-red), var(--primary-red));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            border-bottom: 5px solid var(--crimson);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #ffd700;
+        }
+
+        nav {
+            background: var(--wine);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            transition: all 0.3s;
+            border-radius: 25px;
+        }
+
+        nav ul li a:hover {
+            background: var(--light-red);
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Terms Hero Section */
+        .terms-hero {
+            background: linear-gradient(135deg, rgba(114, 47, 55, 0.92), rgba(192, 57, 43, 0.88)), url('https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=1600');
+            background-size: cover;
+            background-position: center 20%;
+            border-radius: 30px;
+            padding: 3rem 2rem;
+            text-align: center;
+            color: white;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .terms-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+        }
+
+        .terms-hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        .last-updated {
+            background: rgba(255,255,255,0.2);
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 50px;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+        }
+
+        /* Terms Content Layout */
+        .terms-content {
+            background: white;
+            border-radius: 30px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+        }
+
+        .terms-section {
+            margin-bottom: 2.5rem;
+            border-bottom: 1px solid #f0d0d0;
+            padding-bottom: 1.5rem;
+        }
+
+        .terms-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .terms-section h2 {
+            color: var(--primary-red);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .terms-section h3 {
+            color: var(--wine);
+            font-size: 1.3rem;
+            margin: 1rem 0 0.8rem 0;
+        }
+
+        .terms-section p, .terms-section li {
+            color: #3a2a2a;
+            margin-bottom: 0.8rem;
+        }
+
+        .terms-section ul, .terms-section ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .terms-section li {
+            margin-bottom: 0.4rem;
+        }
+
+        .legal-highlight {
+            background: linear-gradient(145deg, #fff0f0, #ffe8e8);
+            padding: 1.5rem;
+            border-radius: 20px;
+            border-left: 5px solid var(--crimson);
+            margin: 1.5rem 0;
+        }
+
+        .legal-highlight p {
+            margin-bottom: 0.5rem;
+        }
+
+        .accept-btn {
+            text-align: center;
+            margin: 2rem 0 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-red);
+            color: white;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1rem;
+            box-shadow: 0 4px 12px rgba(192,57,43,0.3);
+        }
+
+        .btn:hover {
+            background: var(--dark-red);
+            transform: scale(1.02);
+            box-shadow: 0 8px 20px rgba(192,57,43,0.4);
+        }
+
+        .notice-card {
+            background: #fff8e7;
+            border-radius: 20px;
+            padding: 1.2rem 1.8rem;
+            margin: 1.5rem 0;
+            border: 1px solid var(--gold);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .notice-icon {
+            font-size: 2rem;
+        }
+
+        footer {
+            background: #2d1818;
+            color: #ffcccc;
+            padding: 3rem 2rem 1rem;
+            margin-top: 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--light-red);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: #ffcccc;
+            text-decoration: none;
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: var(--rose);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #ffcccc33;
+        }
+
+        @media (max-width: 768px) {
+            .terms-hero h1 {
+                font-size: 2rem;
+            }
+            .container {
+                padding: 1rem;
+            }
+            nav ul {
+                gap: 0.5rem;
+            }
+            .terms-content {
+                padding: 1.5rem;
+            }
+            .terms-section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Xiphoid <span>Recipes Vault</span></div>
+        <p>Where Every Recipe Tells a Story — 500+ Authentic Dishes</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html" style="background: var(--light-red); border-radius: 25px;">Terms Of Privacy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="cookies.html">Cookies Policy</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="terms-hero">
+            <h1>⚖️ Terms of Service</h1>
+            <p>Our culinary vault is built on trust, respect, and shared passion for authentic cooking. These terms outline the agreement between Xiphoid Recipes Vault and you — our cherished community member.</p>
+            <div class="last-updated">📅 Last Updated: April 15, 2026 | Version 2.3</div>
+        </div>
+
+        <div class="terms-content">
+            <!-- Acceptance Clause -->
+            <div class="terms-section">
+                <h2>📜 1. Acceptance of Terms</h2>
+                <p>By accessing or using the Xiphoid Recipes Vault website ("Xiphoid", "we", "our", "us"), including all content, recipes, newsletters, and community features, you agree to comply with and be bound by these Terms of Service. If you do not agree with any part of these terms, please refrain from using our platform. Your continued use constitutes acceptance of any future amendments. We reserve the right to modify these terms at any time, with changes effective upon posting. The "Last Updated" date indicates the latest revision.</p>
+                <div class="notice-card">
+                    <div class="notice-icon">🍲</div>
+                    <div><strong>For home cooks and food lovers:</strong> These terms protect our shared recipe heritage and ensure a respectful, delicious experience for all.</div>
+                </div>
+            </div>
+
+            <!-- Intellectual Property -->
+            <div class="terms-section">
+                <h2>📚 2. Intellectual Property & Recipe Ownership</h2>
+                <p>All content on Xiphoid Recipes Vault — including recipe texts, step-by-step photography, video tutorials, food styling, nutritional analyses, chef annotations, and the unique "red-themed" design elements — is the exclusive property of Xiphoid Recipes Vault or its content contributors and is protected by international copyright laws.</p>
+                <h3>Permitted Use:</h3>
+                <ul>
+                    <li>✔️ You may print recipes for personal, non-commercial home cooking.</li>
+                    <li>✔️ You may share links to our recipes on social media with proper attribution to Xiphoid Recipes Vault.</li>
+                    <li>✔️ You may adapt recipes for dietary restrictions within your own kitchen.</li>
+                </ul>
+                <h3>Prohibited Use:</h3>
+                <ul>
+                    <li>❌ Republishing entire recipes on other websites, cookbooks, or apps without written permission.</li>
+                    <li>❌ Selling our recipe collections, meal plans, or premium content as your own.</li>
+                    <li>❌ Scraping, data mining, or using automated systems to extract recipe data.</li>
+                    <li>❌ Removing watermarks or altering our photography.</li>
+                </ul>
+                <div class="legal-highlight">
+                    <p><strong>✦ User-Generated Recipes:</strong> When you submit an heirloom recipe, family story, or cooking tip to the Vault, you grant Xiphoid a non-exclusive, royalty-free, worldwide license to display, modify (for clarity/testing), and distribute your submission. You retain ownership of your original recipe, but you confirm that you have the right to share it and that it does not infringe any third-party rights. We always credit the contributor.</p>
+                </div>
+            </div>
+
+            <!-- Community Guidelines -->
+            <div class="terms-section">
+                <h2>🤝 3. Community Conduct & Recipe Reviews</h2>
+                <p>The heart of Xiphoid is our vibrant community of cooks. To keep the kitchen friendly and inspiring, you agree to:</p>
+                <ul>
+                    <li>✅ Be respectful in comments, reviews, and forums — constructive feedback only, no hate speech or harassment.</li>
+                    <li>✅ Share accurate recipe modifications — if you altered a recipe significantly, mention it clearly.</li>
+                    <li>✅ Respect dietary and cultural differences — avoid disparaging traditional ingredients or methods.</li>
+                    <li>✅ Report spam, trolling, or inappropriate content to our moderation team at hello@xiphoidrecipes.com.</li>
+                </ul>
+                <p>Violations may result in temporary or permanent suspension of commenting privileges or account termination. We believe in second chances but take safety seriously.</p>
+            </div>
+
+            <!-- Disclaimer & Accuracy -->
+            <div class="terms-section">
+                <h2>⚠️ 4. Disclaimer of Warranties & Recipe Accuracy</h2>
+                <p>While our team triple-tests every recipe and verifies cooking times, temperatures, and ingredient ratios, results may vary due to altitude, humidity, oven calibration, ingredient freshness, or user error. Xiphoid Recipes Vault provides recipes "as is" without any express or implied warranties. We are not liable for:</p>
+                <ul>
+                    <li>🔸 Allergic reactions — please check ingredient labels and consult medical professionals for severe allergies.</li>
+                    <li>🔸 Kitchen accidents, burns, or equipment damage — always practice safe cooking habits.</li>
+                    <li>🔸 Dietary or nutritional inaccuracies — nutritional info is approximate and calculated using standard databases.</li>
+                </ul>
+                <p>We strongly encourage you to exercise your own judgment when cooking, especially when adapting recipes for specific health needs. The Xiphoid team loves you, but we can't flip the pancakes for you!</p>
+            </div>
+
+            <!-- User Accounts & Subscriptions -->
+            <div class="terms-section">
+                <h2>🔐 5. Accounts, Newsletters & Premium Access</h2>
+                <p>Certain features (saving favorites, recipe collections, premium cooking classes) may require account registration. You are responsible for maintaining the confidentiality of your login credentials. You agree to provide accurate, current information. We may send you newsletters, vault updates, or promotional content — you can unsubscribe anytime via the "unsubscribe" link in emails.</p>
+                <p>If we introduce paid subscriptions in the future, specific terms will be provided at checkout. Currently, all core recipes remain 100% free in keeping with our mission of accessibility.</p>
+            </div>
+
+            <!-- Limitation of Liability -->
+            <div class="terms-section">
+                <h2>🛡️ 6. Limitation of Liability</h2>
+                <p>To the fullest extent permitted by law, Xiphoid Recipes Vault, its founders, employees, or affiliates shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the website, including but not limited to: recipe failures, food waste, lost profits, or data loss. Our total liability, if any, shall not exceed the amount you paid to us (if any) in the past six months. Since our service is currently free, liability is limited to $0.</p>
+                <div class="notice-card">
+                    <div class="notice-icon">🍷</div>
+                    <div><strong>Note:</strong> Nothing in these terms excludes liability for death, personal injury caused by negligence, or fraud — we take those matters extremely seriously.</div>
+                </div>
+            </div>
+
+            <!-- Third-Party Links & Ads -->
+            <div class="terms-section">
+                <h2>🔗 7. Third-Party Links & Affiliate Disclosure</h2>
+                <p>Our website may include links to external sites (kitchen tools, ingredient suppliers, cookware) for your convenience. We do not control these third-party websites and are not responsible for their content, privacy practices, or accuracy. Some links may be affiliate links, meaning we earn a small commission if you make a purchase — at no extra cost to you. This helps sustain the Vault and keeps our recipes free. We only promote products we genuinely use and love in our test kitchen.</p>
+            </div>
+
+            <!-- Termination -->
+            <div class="terms-section">
+                <h2>⛔ 8. Termination & Suspension</h2>
+                <p>We reserve the right to suspend or terminate your access to Xiphoid Recipes Vault, without prior notice, for conduct that violates these Terms, endangers the community, or infringes on intellectual property rights. If your account is terminated for cause, you may not re-register. If you wish to delete your account or data, contact us at privacy@xiphoidrecipes.com.</p>
+            </div>
+
+            <!-- Governing Law -->
+            <div class="terms-section">
+                <h2>🌎 9. Governing Law & Dispute Resolution</h2>
+                <p>These Terms shall be governed by and construed in accordance with the laws of the State of New York, without regard to conflict of law principles. Any dispute arising from these terms or your use of the website shall first be attempted to be resolved through good-faith negotiation. If unresolved, disputes shall be submitted to binding arbitration in New York County, NY, under the rules of the American Arbitration Association. You waive the right to participate in class-action lawsuits.</p>
+            </div>
+
+            <!-- Entire Agreement -->
+            <div class="terms-section">
+                <h2>📌 10. Entire Agreement & Contact</h2>
+                <p>These Terms of Service, together with our <a href="privacy.html" style="color: var(--crimson);">Privacy Policy</a> and <a href="cookies.html" style="color: var(--crimson);">Cookies Policy</a>, constitute the entire agreement between you and Xiphoid Recipes Vault. If any provision is found unenforceable, the remaining provisions remain in full force. For any questions regarding these terms, please reach out to our legal & culinary team:</p>
+                <p><strong>📧 Email:</strong> legal@xiphoidrecipes.com<br>
+                <strong>📬 Mail:</strong> Xiphoid Legal, 123 Culinary Street, New York, NY 10001</p>
+            </div>
+
+            <!-- Accept Button with fun modal effect -->
+            <div class="accept-btn">
+                <button class="btn" id="acceptTermsBtn">📖 I Understand & Accept the Terms</button>
+            </div>
+            <p style="text-align: center; font-size: 0.85rem; color: #6b4c4c;">By clicking, you acknowledge that you've read and agreed to the terms above. Your journey with the Vault continues with respect and culinary passion.</p>
+        </div>
+
+        <!-- Additional Information: Changes to Terms Notification -->
+        <div style="background: #fff0e0; border-radius: 20px; padding: 1rem 1.8rem; margin-top: 1rem; text-align: center;">
+            <p>🍅 <strong>Our promise:</strong> We will never sell your personal data or lock recipes behind a paywall. These terms exist to protect our shared food heritage. Cook with love.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Xiphoid Recipes Vault</h3>
+                <p>Preserving authentic recipes since 2024. Your daily cooking companion.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact & Location</h3>
+                <p>📍 123 Culinary Street, Foodie District, New York, NY 10001, USA</p>
+                <p>📞 +1 (555) 789-0123</p>
+                <p>✉️ hello@xiphoidrecipes.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="privacy.html">Privacy Policy</a></p>
+                <p><a href="terms.html">Terms of Service</a></p>
+                <p><a href="contact.html">Contact Us</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <p>Instagram | Facebook | Pinterest | YouTube</p>
+                <p>© 2026 Xiphoid Recipes Vault</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Xiphoid Recipes Vault — Where every red-themed recipe finds a home. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Interactive Accept button with user-friendly confirmation
+        const acceptBtn = document.getElementById('acceptTermsBtn');
+        if (acceptBtn) {
+            acceptBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                // Create a pleasant toast-like notification
+                const toast = document.createElement('div');
+                toast.innerHTML = '🍲 Thank you for accepting the terms! You are now part of the Xiphoid family. Happy cooking!';
+                toast.style.position = 'fixed';
+                toast.style.bottom = '30px';
+                toast.style.left = '50%';
+                toast.style.transform = 'translateX(-50%)';
+                toast.style.backgroundColor = 'var(--wine)';
+                toast.style.color = 'white';
+                toast.style.padding = '1rem 2rem';
+                toast.style.borderRadius = '50px';
+                toast.style.fontWeight = 'bold';
+                toast.style.zIndex = '1000';
+                toast.style.boxShadow = '0 8px 25px rgba(0,0,0,0.2)';
+                toast.style.border = '1px solid var(--gold)';
+                toast.style.fontSize = '1rem';
+                toast.style.backdropFilter = 'blur(5px)';
+                document.body.appendChild(toast);
+                
+                // Optionally store acceptance in localStorage as a gesture
+                localStorage.setItem('xiphoid_terms_accepted', 'true');
+                
+                // Remove toast after 4 seconds
+                setTimeout(() => {
+                    toast.style.opacity = '0';
+                    toast.style.transition = 'opacity 0.5s';
+                    setTimeout(() => {
+                        if (toast.parentNode) toast.parentNode.removeChild(toast);
+                    }, 500);
+                }, 4000);
+                
+                // Animate button feedback
+                acceptBtn.style.transform = 'scale(0.98)';
+                setTimeout(() => {
+                    acceptBtn.style.transform = 'scale(1)';
+                }, 150);
+            });
+        }
+
+        // Smooth scroll for anchor links (if any)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Add subtle animation for legal-highlight boxes on hover
+        const highlights = document.querySelectorAll('.legal-highlight');
+        highlights.forEach(h => {
+            h.addEventListener('mouseenter', () => {
+                h.style.transform = 'translateX(5px)';
+                h.style.transition = 'transform 0.2s ease';
+            });
+            h.addEventListener('mouseleave', () => {
+                h.style.transform = 'translateX(0)';
+            });
+        });
+
+        // Check if user previously accepted (optional fun message on load if they revisit)
+        window.addEventListener('load', () => {
+            const accepted = localStorage.getItem('xiphoid_terms_accepted');
+            if (accepted === 'true') {
+                console.log('❤️ Returning user — terms previously accepted. Thank you for being part of the vault.');
+                // Optional small non-intrusive reminder
+                const reminder = document.createElement('div');
+                reminder.style.position = 'fixed';
+                reminder.style.bottom = '20px';
+                reminder.style.right = '20px';
+                reminder.style.backgroundColor = 'rgba(192,57,43,0.9)';
+                reminder.style.color = 'white';
+                reminder.style.padding = '0.5rem 1rem';
+                reminder.style.borderRadius = '30px';
+                reminder.style.fontSize = '0.8rem';
+                reminder.style.fontWeight = 'bold';
+                reminder.style.zIndex = '999';
+                reminder.style.cursor = 'pointer';
+                reminder.innerHTML = '📜 Terms accepted ✓';
+                reminder.onclick = () => reminder.remove();
+                document.body.appendChild(reminder);
+                setTimeout(() => {
+                    if (reminder.parentNode) reminder.remove();
+                }, 5000);
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xiphoid Recipes Vault | About Our Story & Mission</title>
+    <meta name="description" content="Learn about Xiphoid Recipes Vault - preserving authentic family recipes, our passionate community, and the story behind our red-themed culinary vault.">
+    <meta name="keywords" content="about Xiphoid, recipe vault story, cooking community, authentic recipes, food preservation">
+    <meta name="author" content="Xiphoid Recipes Vault">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+            color: #2d1818;
+            line-height: 1.6;
+        }
+
+        /* Red Theme Variables */
+        :root {
+            --primary-red: #c0392b;
+            --dark-red: #922b21;
+            --light-red: #e74c3c;
+            --crimson: #dc143c;
+            --rose: #ff6b6b;
+            --wine: #722f37;
+            --cream: #fff8f0;
+            --gold: #f39c12;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dark-red), var(--primary-red));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            border-bottom: 5px solid var(--crimson);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #ffd700;
+        }
+
+        nav {
+            background: var(--wine);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            transition: all 0.3s;
+            border-radius: 25px;
+        }
+
+        nav ul li a:hover {
+            background: var(--light-red);
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* About Hero Section */
+        .about-hero {
+            background: linear-gradient(135deg, rgba(114, 47, 55, 0.9), rgba(192, 57, 43, 0.85)), url('https://images.unsplash.com/photo-1507048331197-7d4ac70811cf?w=1600');
+            background-size: cover;
+            background-position: center 30%;
+            border-radius: 30px;
+            padding: 4rem 2rem;
+            text-align: center;
+            color: white;
+            margin-bottom: 3rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .about-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+        }
+
+        .about-hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        /* Story Section */
+        .story-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin: 4rem 0;
+            background: white;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .story-text {
+            padding: 2.5rem;
+        }
+
+        .story-text h2 {
+            color: var(--primary-red);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .story-text h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--crimson);
+        }
+
+        .story-text p {
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+            color: #3a2a2a;
+        }
+
+        .story-image {
+            background: linear-gradient(135deg, var(--primary-red), var(--wine));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .story-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+            transition: transform 0.4s;
+        }
+
+        .story-image img:hover {
+            transform: scale(1.02);
+        }
+
+        /* Mission & Values */
+        .mission-box {
+            background: linear-gradient(145deg, #fff0f0, white);
+            border-radius: 30px;
+            padding: 3rem;
+            margin: 3rem 0;
+            text-align: center;
+            border: 1px solid rgba(192,57,43,0.2);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+
+        .mission-box h2 {
+            color: var(--dark-red);
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2.5rem;
+        }
+
+        .value-card {
+            background: white;
+            padding: 1.8rem;
+            border-radius: 20px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-bottom: 3px solid var(--primary-red);
+        }
+
+        .value-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(192,57,43,0.15);
+        }
+
+        .value-icon {
+            font-size: 2.8rem;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .value-card h3 {
+            color: var(--primary-red);
+            margin-bottom: 0.8rem;
+        }
+
+        /* Team Section */
+        .team-section {
+            margin: 4rem 0;
+        }
+
+        .team-section h2 {
+            text-align: center;
+            color: var(--primary-red);
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .team-card {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            text-align: center;
+            transition: all 0.3s;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .team-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .team-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            background: #ddd;
+        }
+
+        .team-info {
+            padding: 1.5rem;
+        }
+
+        .team-info h3 {
+            color: var(--dark-red);
+            font-size: 1.4rem;
+        }
+
+        .team-info .role {
+            color: var(--crimson);
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+
+        /* Stats Counter */
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            background: var(--wine);
+            border-radius: 30px;
+            padding: 3rem 2rem;
+            margin: 3rem 0;
+            color: white;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.8rem;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+        }
+
+        /* Timeline */
+        .timeline {
+            margin: 4rem 0;
+            background: white;
+            border-radius: 30px;
+            padding: 2rem;
+        }
+
+        .timeline h2 {
+            text-align: center;
+            color: var(--primary-red);
+            margin-bottom: 2rem;
+        }
+
+        .timeline-items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .timeline-item {
+            flex: 1;
+            min-width: 180px;
+            text-align: center;
+            padding: 1rem;
+            position: relative;
+        }
+
+        .timeline-year {
+            background: var(--primary-red);
+            color: white;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-weight: bold;
+            font-size: 1.3rem;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        }
+
+        .timeline-text {
+            font-weight: 500;
+        }
+
+        /* Newsletter CTA */
+        .newsletter-cta {
+            background: linear-gradient(135deg, #fff0f0, #ffe0e0);
+            border-radius: 30px;
+            padding: 3rem;
+            text-align: center;
+            margin: 3rem 0;
+            border: 1px solid var(--light-red);
+        }
+
+        .newsletter-cta h3 {
+            color: var(--dark-red);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-red);
+            color: white;
+            padding: 0.9rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 1rem;
+        }
+
+        .btn:hover {
+            background: var(--dark-red);
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(192,57,43,0.4);
+        }
+
+        footer {
+            background: #2d1818;
+            color: #ffcccc;
+            padding: 3rem 2rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--light-red);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: #ffcccc;
+            text-decoration: none;
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: var(--rose);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #ffcccc33;
+        }
+
+        @media (max-width: 768px) {
+            .story-section {
+                grid-template-columns: 1fr;
+            }
+            .about-hero h1 {
+                font-size: 2rem;
+            }
+            .container {
+                padding: 1rem;
+            }
+            nav ul {
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Xiphoid <span>Recipes Vault</span></div>
+        <p>Where Every Recipe Tells a Story — 500+ Authentic Dishes</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" style="background: var(--light-red); border-radius: 25px;">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html">Terms Of Privacy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="cookies.html">Cookies Policy</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="about-hero">
+            <h1>Our Culinary Soul</h1>
+            <p>Preserving traditions, igniting passion — one red-themed recipe at a time. Welcome to the heart of Xiphoid Recipes Vault.</p>
+        </div>
+
+        <!-- Origin Story -->
+        <div class="story-section">
+            <div class="story-text">
+                <h2>📖 The Xiphoid Origin</h2>
+                <p>In 2024, our founder Elena Rossi noticed a quiet tragedy: handwritten family recipes were being lost to time. Her grandmother's legendary Sunday gravy, her neighbor's secret mole poblano — disappearing. Inspired by the <strong>xiphoid process</strong>, the small shield-shaped structure protecting the sternum, she built a digital vault to safeguard these culinary treasures.</p>
+                <p>What started as 47 cherished family recipes has now blossomed into <strong>547+ rigorously tested dishes</strong> from 68 countries. Each recipe is triple-tested, photographed, and annotated with cultural context, substitutions, and chef's tips. Our red theme isn't just aesthetic — it symbolizes the fiery love, bold flavors, and the vibrant bloodline of global gastronomy.</p>
+                <p>Today, over 250,000 home cooks, professional chefs, and food anthropologists trust the Xiphoid Vault. We're more than a recipe site — we're a living archive, a community, and a promise to future generations that no great dish will ever fade into obscurity.</p>
+            </div>
+            <div class="story-image">
+                <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600" alt="Family cooking together in rustic kitchen">
+            </div>
+        </div>
+
+        <!-- Mission & Values -->
+        <div class="mission-box">
+            <h2>🔥 Our Mission & Core Values</h2>
+            <p style="max-width: 800px; margin: 0 auto;">To democratize authentic cooking by preserving every technique, flavor memory, and heritage recipe — making them accessible, enjoyable, and eternal.</p>
+            <div class="values-grid">
+                <div class="value-card">
+                    <span class="value-icon">🛡️</span>
+                    <h3>Preservation</h3>
+                    <p>We protect recipes like a xiphoid shield. Every dish includes original origins, variations, and historical notes.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-icon">🧪</span>
+                    <h3>Rigorous Testing</h3>
+                    <p>Minimum 3 test runs per recipe. Failures documented, adjustments made, perfection delivered.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-icon">🌍</span>
+                    <h3>Global Inclusivity</h3>
+                    <p>From Oaxacan tlayudas to Hokkaido soup curry — we honor every cuisine with respect and accuracy.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-icon">❤️</span>
+                    <h3>Community First</h3>
+                    <p>User-submitted heirloom recipes are celebrated. Every voice adds richness to the vault.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3>547+</h3>
+                <p>Authentic Recipes</p>
+            </div>
+            <div class="stat-item">
+                <h3>68</h3>
+                <p>Cuisine Categories</p>
+            </div>
+            <div class="stat-item">
+                <h3>250k+</h3>
+                <p>Home Cooks Worldwide</p>
+            </div>
+            <div class="stat-item">
+                <h3>14k+</h3>
+                <p>User Recipe Reviews</p>
+            </div>
+        </div>
+
+        <!-- Meet the Team -->
+        <div class="team-section">
+            <h2>👩‍🍳 Guardians of the Vault</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=400" alt="Chef Elena Rossi" class="team-img">
+                    <div class="team-info">
+                        <h3>Elena Rossi</h3>
+                        <div class="role">Founder & Culinary Director</div>
+                        <p>Former food anthropologist, 3x cookbook author. Elena personally tests every recipe before it enters the vault.</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1556911220-b15b10a2d0e8?w=400" alt="Chef Marcus Chen" class="team-img">
+                    <div class="team-info">
+                        <h3>Marcus Chen</h3>
+                        <div class="role">Executive Recipe Developer</div>
+                        <p>Master of umami & fermentation. Marcus bridges Asian and Latin American techniques with stunning results.</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400" alt="Priya Sharma" class="team-img">
+                    <div class="team-info">
+                        <h3>Priya Sharma</h3>
+                        <div class="role">Heritage Recipe Hunter</div>
+                        <p>Tracks down lost family recipes from remote villages. Priya ensures cultural authenticity in every dish.</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=400" alt="David O'Malley" class="team-img">
+                    <div class="team-info">
+                        <h3>David O'Malley</h3>
+                        <div class="role">Food Photographer & Stylist</div>
+                        <p>The artist behind our rich red-themed visuals. David makes every recipe look as bold as it tastes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Timeline Journey -->
+        <div class="timeline">
+            <h2>⏳ The Xiphoid Chronicle</h2>
+            <div class="timeline-items">
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-text">Founded with 47 heirloom recipes & a mission</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-text">Launched red-themed vault, reached 10k users</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2025</div>
+                    <div class="timeline-text">500+ recipes, global team of 12 chefs</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2025</div>
+                    <div class="timeline-text">Awarded "Best Recipe Archive" by Foodie Digest</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2026</div>
+                    <div class="timeline-text">Interactive vault & cooking classes launch</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Community & Press Recognition -->
+        <div style="background: white; border-radius: 25px; padding: 2rem; margin: 2rem 0;">
+            <h2 style="color: var(--primary-red); text-align: center;">🏆 In the Press & Accolades</h2>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 1.5rem;">
+                <div style="text-align: center;"><span style="font-size: 2rem;">🌟</span><p>“Best Recipe Site 2025” - Epicurious</p></div>
+                <div style="text-align: center;"><span style="font-size: 2rem;">📰</span><p>Featured in NYT Food Section</p></div>
+                <div style="text-align: center;"><span style="font-size: 2rem;">🏅</span><p>Saveur Award for Cultural Preservation</p></div>
+                <div style="text-align: center;"><span style="font-size: 2rem;">🎙️</span><p>Podcast: "The Recipe Vault Chronicles"</p></div>
+            </div>
+        </div>
+
+        <!-- Testimonial Section -->
+        <div style="background: linear-gradient(145deg, #fef5f5, white); border-radius: 30px; padding: 2rem; margin: 2rem 0;">
+            <h2 style="color: var(--primary-red); text-align: center;">💬 Voices from the Community</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                <div style="background: white; padding: 1.5rem; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <p>“Xiphoid helped me recreate my late grandmother's beef bourguignon. The detailed notes on wine reduction were a lifesaver. I cried when I tasted it.”</p>
+                    <p style="margin-top: 1rem; font-weight: bold;">— Marie L., France</p>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <p>“Finally, a recipe site that respects Asian cooking methods! The tonkotsu ramen tutorial was better than any cooking class I've taken.”</p>
+                    <p style="margin-top: 1rem; font-weight: bold;">— Kenji T., Japan</p>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <p>“As a culinary student, the Xiphoid vault is my go-to reference. The historical context for each dish is unmatched.”</p>
+                    <p style="margin-top: 1rem; font-weight: bold;">— Sofia R., Mexico</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="newsletter-cta">
+            <h3>✨ Join the Red-Themed Revolution</h3>
+            <p>Subscribe to our newsletter for weekly recipe treasures, cooking tips, and exclusive vault access.</p>
+            <button class="btn" onclick="alert('Welcome to Xiphoid family! You will receive authentic recipes and stories weekly. 🍷')">Subscribe to Culinary Letters →</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Xiphoid Recipes Vault</h3>
+                <p>Preserving authentic recipes since 2024. Your daily cooking companion.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact & Location</h3>
+                <p>📍 123 Culinary Street, Foodie District, New York, NY 10001, USA</p>
+                <p>📞 +1 (555) 789-0123</p>
+                <p>✉️ hello@xiphoidrecipes.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="privacy.html">Privacy Policy</a></p>
+                <p><a href="terms.html">Terms of Service</a></p>
+                <p><a href="contact.html">Contact Us</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <p>Instagram | Facebook | Pinterest | YouTube</p>
+                <p>© 2025 Xiphoid Recipes Vault</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Xiphoid Recipes Vault — Where every red-themed recipe finds a home. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Add subtle animation for stat counters when they come into view
+        const statNumbers = document.querySelectorAll('.stat-item h3');
+        const animateNumbers = () => {
+            statNumbers.forEach(stat => {
+                const finalNumber = parseInt(stat.innerText);
+                if (!stat.dataset.animated && finalNumber) {
+                    stat.dataset.animated = 'true';
+                    let current = 0;
+                    const increment = finalNumber / 50;
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= finalNumber) {
+                            stat.innerText = finalNumber + (stat.innerText.includes('+') ? '+' : '');
+                            clearInterval(timer);
+                        } else {
+                            stat.innerText = Math.floor(current) + (stat.innerText.includes('+') ? '+' : '');
+                        }
+                    }, 20);
+                }
+            });
+        };
+
+        // Intersection Observer for stats
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateNumbers();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const statsContainer = document.querySelector('.stats-container');
+        if (statsContainer) observer.observe(statsContainer);
+
+        // Simple hover effect for team cards
+        const teamCards = document.querySelectorAll('.team-card');
+        teamCards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-8px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>

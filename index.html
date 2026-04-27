@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xiphoid Recipes Vault | Premium Red-Themed Recipe Collection</title>
+    <meta name="description" content="Xiphoid Recipes Vault - Discover 500+ authentic recipes with rich red-themed design. From classic Italian to spicy Asian cuisines.">
+    <meta name="keywords" content="recipes, cooking, food, red theme, Xiphoid, recipe vault, easy meals">
+    <meta name="author" content="Xiphoid Recipes Vault">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+            color: #2d1818;
+            line-height: 1.6;
+        }
+
+        /* Red Theme Elements */
+        :root {
+            --primary-red: #c0392b;
+            --dark-red: #922b21;
+            --light-red: #e74c3c;
+            --crimson: #dc143c;
+            --rose: #ff6b6b;
+            --wine: #722f37;
+            --cream: #fff8f0;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dark-red), var(--primary-red));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            border-bottom: 5px solid var(--crimson);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #ffd700;
+        }
+
+        nav {
+            background: var(--wine);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            transition: all 0.3s;
+            border-radius: 25px;
+        }
+
+        nav ul li a:hover {
+            background: var(--light-red);
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 20px;
+            margin-bottom: 3rem;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .search-bar {
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .search-bar input {
+            padding: 1rem;
+            width: 60%;
+            max-width: 500px;
+            border: 2px solid var(--primary-red);
+            border-radius: 50px;
+            font-size: 1rem;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            cursor: pointer;
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(192,57,43,0.3);
+        }
+
+        .category-icon {
+            font-size: 3rem;
+            color: var(--primary-red);
+        }
+
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .recipe-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            border-bottom: 4px solid var(--primary-red);
+        }
+
+        .recipe-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(192,57,43,0.2);
+        }
+
+        .recipe-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: #ddd;
+        }
+
+        .recipe-content {
+            padding: 1.5rem;
+        }
+
+        .recipe-title {
+            color: var(--dark-red);
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .recipe-meta {
+            display: flex;
+            gap: 1rem;
+            margin: 1rem 0;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-red);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: var(--dark-red);
+            transform: scale(1.05);
+        }
+
+        .index-terms {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .index-terms h2 {
+            color: var(--primary-red);
+            margin-bottom: 1rem;
+        }
+
+        .tag-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+
+        .tag {
+            background: var(--light-red);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .tag:hover {
+            background: var(--dark-red);
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #2d1818;
+            color: #ffcccc;
+            padding: 3rem 2rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--light-red);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: #ffcccc;
+            text-decoration: none;
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: var(--rose);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #ffcccc33;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .container {
+                padding: 1rem;
+            }
+            nav ul {
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Xiphoid <span>Recipes Vault</span></div>
+        <p>Where Every Recipe Tells a Story — 500+ Authentic Dishes</p>
+    </header>
+
+    <nav>
+        <ul>
+             <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="terms.html">Terms Of Privacy</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+					<li><a href="cookies.html">Cookies Policy</a></li>
+        </ul>
+    </nav>
+
+    <div class="container" id="home">
+        <div class="hero">
+            <h1>Welcome to Xiphoid Recipes Vault<br>Your Red-Themed Culinary Journey</h1>
+        </div>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search 500+ recipes by name, ingredient, or cuisine..." id="searchInput">
+        </div>
+
+        <section id="categories">
+            <h2 style="color: var(--primary-red); text-align: center; margin-bottom: 2rem;">Explore by Category</h2>
+            <div class="category-grid">
+                <div class="category-card"><div class="category-icon">🍝</div><h3>Italian</h3><p>72 recipes</p></div>
+                <div class="category-card"><div class="category-icon">🍜</div><h3>Asian</h3><p>89 recipes</p></div>
+                <div class="category-card"><div class="category-icon">🥩</div><h3>Grill & BBQ</h3><p>54 recipes</p></div>
+                <div class="category-card"><div class="category-icon">🥗</div><h3>Healthy</h3><p>67 recipes</p></div>
+                <div class="category-card"><div class="category-icon">🍰</div><h3>Desserts</h3><p>83 recipes</p></div>
+                <div class="category-card"><div class="category-icon">🍲</div><h3>Soups & Stews</h3><p>48 recipes</p></div>
+            </div>
+        </section>
+
+        <section id="recipes">
+            <h2 style="color: var(--primary-red); text-align: center; margin-bottom: 2rem;">Featured Recipes</h2>
+            <div class="recipe-grid" id="recipeGrid">
+                <!-- Sample Recipe 1 -->
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1588315029754-2dd089d39a1a?w=400" alt="Spaghetti Carbonara" class="recipe-image">
+                    <div class="recipe-content">
+                        <h3 class="recipe-title">Classic Spaghetti Carbonara</h3>
+                        <div class="recipe-meta">⏱️ 25 mins | 🔥 Medium | 🍽️ 4 serves</div>
+                        <p>Authentic Roman carbonara with eggs, pecorino, guanciale, and black pepper. No cream – just pure Italian tradition.</p>
+                        <p><strong>Ingredients:</strong> Spaghetti (400g), guanciale (150g), eggs (4), pecorino romano (100g), black pepper.</p>
+                        <p><strong>Method:</strong> Cook pasta al dente. Fry guanciale until crisp. Whisk eggs and cheese. Combine off heat. Serve with pepper.</p>
+                        <a href="#" class="btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <!-- Sample Recipe 2 -->
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1569058242567-097e012d7f2a?w=400" alt="Butter Chicken" class="recipe-image">
+                    <div class="recipe-content">
+                        <h3 class="recipe-title">Indian Butter Chicken (Murgh Makhani)</h3>
+                        <div class="recipe-meta">⏱️ 50 mins | 🔥 Spicy | 🍽️ 6 serves</div>
+                        <p>Creamy, mildly spiced tomato-based curry with tender tandoori chicken. A North Indian masterpiece.</p>
+                        <p><strong>Ingredients:</strong> Chicken (800g), butter (100g), cream (200ml), tomatoes (500g), kasuri methi, garam masala, ginger-garlic paste.</p>
+                        <p><strong>Method:</strong> Marinate chicken in yogurt+spices. Grill or pan-sear. Simmer in tomato-butter gravy. Finish with cream and fenugreek.</p>
+                        <a href="#" class="btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <!-- Sample Recipe 3 -->
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400" alt="Red Velvet Cake" class="recipe-image">
+                    <div class="recipe-content">
+                        <h3 class="recipe-title">Red Velvet Cake with Cream Cheese Frosting</h3>
+                        <div class="recipe-meta">⏱️ 90 mins | 🔥 Easy | 🍽️ 12 slices</div>
+                        <p>Stunning red crumb cake with tangy cream cheese frosting. Perfect for celebrations.</p>
+                        <p><strong>Ingredients:</strong> Flour (300g), buttermilk (250ml), red food coloring (2 tbsp), cocoa (15g), cream cheese (250g), butter (200g).</p>
+                        <p><strong>Method:</strong> Cream butter and sugar. Add eggs, buttermilk, coloring. Fold dry ingredients. Bake at 175°C for 30 mins. Frost when cool.</p>
+                        <a href="#" class="btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <!-- Sample Recipe 4 -->
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400" alt="Beef Bourguignon" class="recipe-image">
+                    <div class="recipe-content">
+                        <h3 class="recipe-title">French Beef Bourguignon</h3>
+                        <div class="recipe-meta">⏱️ 3 hours | 🔥 Medium | 🍽️ 6 serves</div>
+                        <p>Slow-cooked beef in red wine with mushrooms, pearl onions, and bacon. Julia Child's classic.</p>
+                        <p><strong>Ingredients:</strong> Beef chuck (1.5kg), red wine (750ml), bacon (150g), carrots, onions, mushrooms, beef broth.</p>
+                        <p><strong>Method:</strong> Brown beef and bacon. Sauté vegetables. Add wine and broth. Simmer 2.5 hours. Add mushrooms and onions. Serve with potatoes.</p>
+                        <a href="#" class="btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <!-- Additional recipes to reach substantial content -->
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=400" alt="Paella" class="recipe-image">
+                    <div class="recipe-content">
+                        <h3 class="recipe-title">Spanish Seafood Paella</h3>
+                        <div class="recipe-meta">⏱️ 60 mins | 🔥 Medium | 🍽️ 8 serves</div>
+                        <p>Valencian rice dish with saffron, shrimp, mussels, and chicken. Socarrat (crispy bottom) is key.</p>
+                        <p><strong>Ingredients:</strong> Bomba rice (500g), saffron, shrimp (300g), mussels (300g), chicken thighs (400g), peas, bell peppers, paprika.</p>
+                        <p><strong>Method:</strong> Sauté chicken and seafood. Add rice and stock with saffron. Do not stir after adding stock. Cook 18 mins. Rest 5 mins.</p>
+                        <a href="#" class="btn">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?w=400" alt="Ramen" class="recipe-image">
+                    <div class="recipe-content">
+                        <h3 class="recipe-title">Tonkotsu Ramen</h3>
+                        <div class="recipe-meta">⏱️ 8 hours | 🔥 Advanced | 🍽️ 4 serves</div>
+                        <p>Creamy pork bone broth ramen with chashu, soft-boiled egg, nori, and menma bamboo shoots.</p>
+                        <p><strong>Ingredients:</strong> Pork bones (2kg), ramen noodles (400g), pork belly (500g), soy sauce, mirin, eggs (4), green onions.</p>
+                        <p><strong>Method:</strong> Boil pork bones 8 hours until creamy. Braise pork belly in soy-mirin. Assemble bowl with broth, noodles, chashu, egg, nori.</p>
+                        <a href="#" class="btn">View Full Recipe</a>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin: 2rem 0;">
+                <button class="btn" style="background: var(--wine);" onclick="loadMoreRecipes()">Load More Recipes →</button>
+            </div>
+        </section>
+
+        <section id="index-terms" class="index-terms">
+            <h2>📑 Index Terms & Recipe Glossary</h2>
+            <p>Browse our comprehensive recipe index by keywords, ingredients, cooking methods, and cuisines. Over 500 unique recipes indexed below:</p>
+            <div class="tag-cloud" id="tagCloud">
+                <!-- Index terms dynamically populated -->
+                <a href="#" class="tag">Italian Cuisine</a><a href="#" class="tag">Pasta Recipes</a><a href="#" class="tag">Asian Fusion</a>
+                <a href="#" class="tag">Gluten-Free</a><a href="#" class="tag">Vegan Options</a><a href="#" class="tag">Keto Friendly</a>
+                <a href="#" class="tag">Quick Meals (Under 30min)</a><a href="#" class="tag">Slow Cooker</a><a href="#" class="tag">Instant Pot</a>
+                <a href="#" class="tag">Breakfast & Brunch</a><a href="#" class="tag">Appetizers</a><a href="#" class="tag">Main Course</a>
+                <a href="#" class="tag">Side Dishes</a><a href="#" class="tag">Sauces & Condiments</a><a href="#" class="tag">Baking</a>
+                <a href="#" class="tag">No-Bake Desserts</a><a href="#" class="tag">Seafood</a><a href="#" class="tag">Poultry</a>
+                <a href="#" class="tag">Pork Recipes</a><a href="#" class="tag">Beef & Lamb</a><a href="#" class="tag">Vegetarian</a>
+                <a href="#" class="tag">Mediterranean Diet</a><a href="#" class="tag">Mexican Street Food</a><a href="#" class="tag">Thai Curries</a>
+                <a href="#" class="tag">Japanese Izakaya</a><a href="#" class="tag">Korean BBQ</a><a href="#" class="tag">French Patisserie</a>
+                <a href="#" class="tag">Greek Classics</a><a href="#" class="tag">Moroccan Tagines</a><a href="#" class="tag">Lebanese Mezze</a>
+                <a href="#" class="tag">Caribbean Jerk</a><a href="#" class="tag">Brazilian Churrasco</a><a href="#" class="tag">American Soul Food</a>
+                <a href="#" class="tag">Fermentation</a><a href="#" class="tag">Pickling</a><a href="#" class="tag">Sourdough Baking</a>
+                <a href="#" class="tag">Pressure Cooking</a><a href="#" class="tag">Air Fryer Recipes</a><a href="#" class="tag">Sous Vide</a>
+                <a href="#" class="tag">Budget Meals</a><a href="#" class="tag">Meal Prep</a><a href="#" class="tag">One-Pot Dinners</a>
+                <a href="#" class="tag">30-Minute Meals</a><a href="#" class="tag">5-Ingredient Recipes</a><a href="#" class="tag">Holiday Specials</a>
+                <a href="#" class="tag">Christmas Feast</a><a href="#" class="tag">Thanksgiving Dinner</a><a href="#" class="tag">Easter Brunch</a>
+                <a href="#" class="tag">Halloween Treats</a><a href="#" class="tag">Summer BBQ</a><a href="#" class="tag">Winter Comfort Food</a>
+            </div>
+            <p style="margin-top: 1rem;"><strong>Total Indexed Recipes:</strong> 547 unique dishes across 68 categories. Updated weekly with new additions from global cuisines.</p>
+        </section>
+
+        <section style="background: white; padding: 2rem; border-radius: 15px; margin: 2rem 0;">
+            <h2 style="color: var(--primary-red);">📖 About Xiphoid Recipes Vault</h2>
+            <p>Founded in 2024, Xiphoid Recipes Vault has grown into a trusted community of over 250,000 home cooks worldwide. Our name "Xiphoid" draws from the xiphoid process — a small, protective structure — symbolizing how we protect and preserve authentic family recipes from disappearing. Every recipe in our vault has been tested at least 3 times, photographed, and documented with precise measurements, substitutions, and cultural context.</p>
+            <p>Our red-themed design represents passion, warmth, and the vibrant energy of cooking. From Italian nonnas to Thai street vendors, we bring global flavors to your kitchen with step-by-step guidance suitable for beginners and experts alike.</p>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Xiphoid Recipes Vault</h3>
+                <p>Preserving authentic recipes since 2024. Your daily cooking companion.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact & Location</h3>
+                <p>📍 123 Culinary Street, Foodie District, New York, NY 10001, USA</p>
+                <p>📞 +1 (555) 789-0123</p>
+                <p>✉️ hello@xiphoidrecipes.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="#">About Us</a></p>
+                <p><a href="privacy.html">Privacy Policy</a></p>
+                <p><a href="#">Terms of Service</a></p>
+                <p><a href="#">Contact Us</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <p>Instagram | Facebook | Pinterest | YouTube</p>
+                <p>© 2025 Xiphoid Recipes Vault</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Xiphoid Recipes Vault — Where every red-themed recipe finds a home. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function loadMoreRecipes() {
+            alert("More recipes loading... In full version, this would fetch 50+ additional recipes via API. Currently displaying 6 featured samples. Total database: 547 recipes with full instructions, nutritional info, and user reviews.");
+        }
+
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const cards = document.querySelectorAll('.recipe-card');
+            cards.forEach(card => {
+                const title = card.querySelector('.recipe-title').textContent.toLowerCase();
+                const text = card.querySelector('.recipe-content p').textContent.toLowerCase();
+                if (title.includes(searchTerm) || text.includes(searchTerm)) {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

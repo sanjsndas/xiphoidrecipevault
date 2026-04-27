@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Privacy Policy | Xiphoid Recipes Vault</title>
+    <meta name="description" content="Read the Privacy Policy of Xiphoid Recipes Vault. Learn how we collect, use, and protect your personal data when you visit our recipe website.">
+    <meta name="keywords" content="privacy policy, data protection, GDPR, recipe website privacy, Xiphoid privacy">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+            color: #2d1818;
+            line-height: 1.6;
+        }
+
+        /* Red Theme Variables (same as main site) */
+        :root {
+            --primary-red: #c0392b;
+            --dark-red: #922b21;
+            --light-red: #e74c3c;
+            --crimson: #dc143c;
+            --rose: #ff6b6b;
+            --wine: #722f37;
+            --cream: #fff8f0;
+            --shadow-sm: 0 5px 15px rgba(0,0,0,0.08);
+            --shadow-md: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        /* Header & Navigation (consistent) */
+        header {
+            background: linear-gradient(135deg, var(--dark-red), var(--primary-red));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            border-bottom: 5px solid var(--crimson);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #ffd700;
+        }
+
+        nav {
+            background: var(--wine);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            transition: all 0.3s;
+            border-radius: 25px;
+        }
+
+        nav ul li a:hover {
+            background: var(--light-red);
+            transform: translateY(-2px);
+        }
+
+        /* Main container */
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Hero section for privacy page */
+        .privacy-hero {
+            background: linear-gradient(rgba(114, 47, 55, 0.9), rgba(146, 43, 33, 0.9)), url('https://images.unsplash.com/photo-1592417817098-8fd3d9d14b9a?w=1600');
+            background-size: cover;
+            background-position: center 30%;
+            border-radius: 28px;
+            padding: 3rem 2rem;
+            margin-bottom: 2.5rem;
+            text-align: center;
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+
+        .privacy-hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .privacy-hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        /* Privacy content card */
+        .privacy-card {
+            background: white;
+            border-radius: 32px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 2rem;
+            border-top: 6px solid var(--primary-red);
+        }
+
+        .privacy-card h2 {
+            color: var(--primary-red);
+            font-size: 1.9rem;
+            margin-top: 1.8rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid var(--light-red);
+            padding-left: 1rem;
+        }
+
+        .privacy-card h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .privacy-card h3 {
+            color: var(--wine);
+            font-size: 1.4rem;
+            margin: 1.5rem 0 0.8rem 0;
+        }
+
+        .privacy-card p, .privacy-card li {
+            color: #2d2a2a;
+            margin-bottom: 1rem;
+        }
+
+        .privacy-card ul, .privacy-card ol {
+            margin-left: 2rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .privacy-card li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-box {
+            background: #fff2ef;
+            border-left: 4px solid var(--crimson);
+            padding: 1.2rem 1.8rem;
+            border-radius: 20px;
+            margin: 1.5rem 0;
+            font-style: normal;
+        }
+
+        .last-updated {
+            background: #fae9e7;
+            display: inline-block;
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--dark-red);
+            font-weight: bold;
+            margin-bottom: 1.2rem;
+        }
+
+        .table-of-contents {
+            background: #fdf6f3;
+            padding: 1.2rem 1.8rem;
+            border-radius: 24px;
+            margin-bottom: 2rem;
+        }
+
+        .table-of-contents h3 {
+            margin-top: 0;
+            color: var(--dark-red);
+        }
+
+        .table-of-contents ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.8rem;
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .table-of-contents li a {
+            color: var(--primary-red);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dotted transparent;
+            transition: 0.2s;
+        }
+
+        .table-of-contents li a:hover {
+            border-bottom-color: var(--primary-red);
+        }
+
+        footer {
+            background: #2d1818;
+            color: #ffcccc;
+            padding: 3rem 2rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--light-red);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section a {
+            color: #ffcccc;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            color: var(--rose);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #ffcccc33;
+        }
+
+        @media (max-width: 850px) {
+            .privacy-hero h1 {
+                font-size: 2rem;
+            }
+            nav ul {
+                gap: 0.8rem;
+            }
+            .privacy-card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Xiphoid <span>Recipes Vault</span></div>
+    <p>Where Every Recipe Tells a Story — 500+ Authentic Dishes</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Terms Of Privacy</a></li>
+        <li><a href="privacy.html" style="background: var(--light-red);">Privacy Policy</a></li>
+        <li><a href="#">Cookies Policy</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <!-- Hero Section -->
+    <div class="privacy-hero">
+        <h1>🔒 Your Privacy Matters</h1>
+        <p>At Xiphoid Recipes Vault, we treat your personal data like a cherished family recipe — with respect, care, and confidentiality.</p>
+    </div>
+
+    <!-- Main Privacy Content -->
+    <div class="privacy-card">
+        <div class="last-updated">📅 Last updated: April 23, 2026</div>
+        
+        <!-- Table of Contents -->
+        <div class="table-of-contents">
+            <h3>📖 Quick navigation</h3>
+            <ul>
+                <li><a href="#information-collect">Information we collect</a></li>
+                <li><a href="#use-info">How we use your data</a></li>
+                <li><a href="#cookies">Cookies & tracking</a></li>
+                <li><a href="#sharing">Sharing & third parties</a></li>
+                <li><a href="#datasecurity">Data security</a></li>
+                <li><a href="#yourrights">Your rights (GDPR/CCPA)</a></li>
+                <li><a href="#children">Children’s privacy</a></li>
+                <li><a href="#contact-privacy">Contact us</a></li>
+            </ul>
+        </div>
+        
+        <h2 id="information-collect">🍳 1. Information We Collect</h2>
+        <p>When you visit Xiphoid Recipes Vault, we collect limited information to improve your cooking experience and respond to your requests. The types of information include:</p>
+        <ul>
+            <li><strong>Personal Information you provide voluntarily:</strong> When you fill out our contact form, subscribe to our newsletter, or leave a recipe comment, you may share your name, email address, and message content. We only collect what’s necessary to serve you better.</li>
+            <li><strong>Automated usage data:</strong> Like most recipe websites, we gather anonymous data such as IP address, browser type, device information, pages visited, and time spent on our delicious content. This helps us understand which recipes are fan favorites.</li>
+            <li><strong>Recipe preferences:</strong> If you save recipes or use interactive features (future updates), we may store your preferences with your consent.</li>
+        </ul>
+        
+        <div class="highlight-box">
+            🍅 <strong>Our promise:</strong> We never sell your personal information to third parties. Your data is used solely to enhance your culinary journey and communicate with you about our vault of recipes.
+        </div>
+        
+        <h2 id="use-info">📧 2. How We Use Your Information</h2>
+        <p>Your data helps us stir up the perfect experience. Specifically, we use the information we collect to:</p>
+        <ul>
+            <li>Respond to your inquiries, recipe suggestions, and support requests (we love hearing from food lovers!).</li>
+            <li>Send occasional newsletters or promotional updates about new recipe collections, only if you opted in.</li>
+            <li>Improve website navigation, personalize content, and analyze trends (e.g., most popular pasta recipes).</li>
+            <li>Prevent fraud, enhance security, and comply with legal obligations.</li>
+        </ul>
+        
+        <h2 id="cookies">🍪 3. Cookies & Similar Technologies</h2>
+        <p>Xiphoid Recipes Vault uses cookies to remember your preferences, analyze site traffic, and ensure our pages load as smoothly as a velvet sauce. Cookies are small text files stored on your device. We use:</p>
+        <ul>
+            <li><strong>Essential cookies:</strong> Required for basic functionality (e.g., navigating pages).</li>
+            <li><strong>Analytics cookies:</strong> Help us measure which recipes are trending, using services like Google Analytics (anonymized).</li>
+            <li><strong>Preference cookies:</strong> Remember your display choices (dark mode not yet, but maybe in future!).</li>
+        </ul>
+        <p>You can manage or disable cookies via your browser settings. However, disabling cookies may affect some interactive features. By continuing to use our site, you consent to our use of cookies as described in this policy.</p>
+        
+        <h2 id="sharing">🤝 4. Sharing Your Information with Third Parties</h2>
+        <p>We respect your privacy like a secret spice blend. We do not sell, trade, or rent your personal data. However, we may share limited information in these circumstances:</p>
+        <ul>
+            <li><strong>Service providers:</strong> Trusted partners who help operate our website (e.g., hosting providers, email platforms) under strict confidentiality agreements.</li>
+            <li><strong>Legal requirements:</strong> If required by law, court order, or to protect the rights, safety, or property of Xiphoid Recipes Vault, our users, or others.</li>
+            <li><strong>Business transfers:</strong> In the unlikely event of a merger or acquisition, your data may be transferred with appropriate notice.</li>
+        </ul>
+        
+        <h2 id="datasecurity">🛡️ 5. Data Security & Retention</h2>
+        <p>We implement industry-standard security measures — including SSL encryption, firewalls, and regular audits — to safeguard your personal information against unauthorized access, alteration, or destruction. Your data is retained only as long as necessary to fulfill the purposes outlined in this policy or as required by law (e.g., for record-keeping). Contact form inquiries are stored for up to 24 months unless you request deletion.</p>
+        
+        <div class="highlight-box">
+            🔐 <strong>Your trust is our main ingredient.</strong> We regularly review our security protocols to ensure your data stays as fresh and protected as our recipes.
+        </div>
+        
+        <h2 id="yourrights">🌍 6. Your Rights (GDPR / CCPA / Global Privacy)</h2>
+        <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+        <ul>
+            <li><strong>Right to access:</strong> Request a copy of the personal data we hold about you.</li>
+            <li><strong>Right to rectification:</strong> Correct inaccurate or incomplete information.</li>
+            <li><strong>Right to erasure (“right to be forgotten”):</strong> Ask us to delete your personal data, subject to legal exceptions.</li>
+            <li><strong>Right to restrict processing:</strong> Limit how we use your data.</li>
+            <li><strong>Right to data portability:</strong> Receive your data in a structured, machine-readable format.</li>
+            <li><strong>Right to object:</strong> Opt-out of marketing communications or certain data processing.</li>
+            <li><strong>CCPA (California residents):</strong> Right to know what personal information is collected, request deletion, and opt-out of “sales” (we do not sell your data).</li>
+        </ul>
+        <p>To exercise any of these rights, please email us at <strong>privacy@xiphoidrecipes.com</strong> or use our contact form. We will respond within 30 days.</p>
+        
+        <h2 id="children">🧒 7. Children’s Privacy</h2>
+        <p>Xiphoid Recipes Vault is intended for general audiences and does not knowingly collect personal information from children under 13 years of age (or under 16 in certain regions). If you are a parent or guardian and believe your child has provided us with personal data, please contact us immediately, and we will take steps to delete such information.</p>
+        
+        <h2 id="contact-privacy">✍️ 8. Changes to This Privacy Policy & Contact</h2>
+        <p>We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. Any revisions will be posted on this page with an updated “Last updated” date. We encourage you to review this policy periodically.</p>
+        <p><strong>If you have any questions, concerns, or recipe-related privacy inquiries, please reach out to our Data Protection & Kitchen Team:</strong></p>
+        <ul>
+            <li>Email: <a href="mailto:privacy@xiphoidrecipes.com" style="color: var(--primary-red);">privacy@xiphoidrecipes.com</a></li>
+            <li>Contact form: <a href="contact.html" style="color: var(--primary-red);">Go to our contact page</a></li>
+            <li>Postal address: Xiphoid Recipes Vault — Privacy Office, 123 Culinary Street, Foodie District, New York, NY 10001, USA</li>
+        </ul>
+        
+        <div class="highlight-box" style="margin-top: 2rem;">
+            💌 <strong>Thank you for being part of our food community.</strong> Your privacy is a priority, just like creating delicious, reliable recipes. Cook with confidence!
+        </div>
+    </div>
+    
+    <!-- Additional compliance note -->
+    <div style="background: rgba(192,57,43,0.06); border-radius: 24px; padding: 1.3rem; text-align: center; border: 1px solid #ffc7c7;">
+        <p style="font-size: 0.95rem;">🔍 This Privacy Policy complies with GDPR, CCPA, and international data protection frameworks. For cookie preferences, manage settings via your browser. We are committed to transparency.</p>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Xiphoid Recipes Vault</h3>
+            <p>Preserving authentic recipes since 2024. Your daily cooking companion.</p>
+        </div>
+        <div class="footer-section">
+            <h3>Contact & Location</h3>
+            <p>📍 123 Culinary Street, Foodie District, New York, NY 10001, USA</p>
+            <p>📞 +1 (555) 789-0123</p>
+            <p>✉️ hello@xiphoidrecipes.com</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <p><a href="#">About Us</a></p>
+            <p><a href="privacy.html">Privacy Policy</a></p>
+            <p><a href="#">Terms of Service</a></p>
+            <p><a href="contact.html">Contact Us</a></p>
+        </div>
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <p>Instagram | Facebook | Pinterest | YouTube</p>
+            <p>© 2025 Xiphoid Recipes Vault</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Xiphoid Recipes Vault — Trusted recipes, transparent privacy. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- No heavy JS needed, but we add small console greeting (optional) -->
+<script>
+    (function() {
+        // Optional: just to show a friendly console message for devs
+        console.log("🍲 Xiphoid Recipes Vault | Privacy Policy loaded — we respect your data.");
+        // Dynamically adjust year if needed (just for consistency)
+        const yearElement = document.querySelector('.footer-section p:last-child');
+        if (yearElement && yearElement.innerText.includes('© 2025')) {
+            // keep as is, but we could update dynamically but fine
+        }
+    })();
+</script>
+</body>
+</html>
